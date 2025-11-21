@@ -2,7 +2,7 @@ import { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'io.ionic.starter',
-  appName: 'DI04_TA01',
+  appName: 'DI04_TA02',
   webDir: 'www',
   server: {
     androidScheme: 'https'
